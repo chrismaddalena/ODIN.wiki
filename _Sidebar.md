@@ -10,3 +10,4 @@
     * [Neo4j Schema](https://github.com/chrismaddalena/ODIN/wiki/Neo4j-Schema)
 * [FAQ](https://github.com/chrismaddalena/ODIN/wiki/FAQ)
 * [Known Issues](https://github.com/chrismaddalena/ODIN/wiki/Known-Issues)
+* [Credits](https://github.com/chrismaddalena/ODIN/wiki/Credits)
