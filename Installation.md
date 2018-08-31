@@ -6,7 +6,7 @@ ODIN requires **Python 3**. Using `pipenv` for managing the required libraries i
 3. Run: `cd ODIN && pipenv install`
 4. Start using ODIN by running: `pipenv shell`
 
-**Optional:** Install PhantomJS -- `brew install phantomjs` or `apt install phtanomjs`
+**Optional:** Install PhantomJS -- `brew install phantomjs` or `apt install phantomjs`
 
 **This may go away soon due to PhantomJS no longer being actively supported and developed with Selenium.**
 
