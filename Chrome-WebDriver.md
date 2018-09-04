@@ -17,9 +17,9 @@ If a system lacks Chrome or there is a problem with the binary, ODIN will, for n
 
 PhantomJS must be installed. This can be accomplished easily using package managers:
 
-macOS: `brew install phantomjs`
-Linux: `apt install phantomjs`
-Windows: `choco install phantomjs`
+* macOS: `brew install phantomjs`
+* Linux: `apt install phantomjs`
+* Windows: `choco install phantomjs`
 
 PhantomJS can be manually installed using downloads available here:
 
