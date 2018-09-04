@@ -1,6 +1,6 @@
 # Known Issues
 
-## Tweepy throws a syntax error involving "async"**
+## Tweepy throws a syntax error involving "async"
 
 Tweepy is used to interact with the Twitter API. If you are using Python v3.7, Tweepy breaks because it tries to use `async` as a variable and this is not allowed in v3.7. This has been fixed, but Tweepy has not pushed a release with the updated code.
 
