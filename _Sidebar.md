@@ -8,6 +8,7 @@
     * [HTML Reports](https://github.com/chrismaddalena/ODIN/wiki/HTML-Reports)
   * [Graphing Data](https://github.com/chrismaddalena/ODIN/wiki/Graphing-Data)
     * [Neo4j Schema](https://github.com/chrismaddalena/ODIN/wiki/Neo4j-Schema)
+    * [Example Neo4j Queries](https://github.com/chrismaddalena/ODIN/wiki/Example-Neo4j-Queries)
 * [FAQ](https://github.com/chrismaddalena/ODIN/wiki/FAQ)
 * [Known Issues](https://github.com/chrismaddalena/ODIN/wiki/Known-Issues)
 * [Credits](https://github.com/chrismaddalena/ODIN/wiki/Credits)
